@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunnyside Agency - Muldem Taza</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        box-sizing: border-box;
+      }
+
+      .bas_blok {
+        background-image: url("images/desktop/image-header.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 600px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        color: white;
+        text-align: center;
+        width: 100%;
+      }
+
+      .bas_nav {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+      }
+
+      .silteme {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+
+      .silteme span {
+        color: white;
+        padding: 10px 0;
+      }
+
+      .knopka {
+        color: black !important;
+        background-color: white;
+        padding: 10px 20px;
+        border-radius: 30px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+
+      .bas_blok h1 {
+        font-size: 48px;
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      .bas_blok img {
+        margin-top: 40px;
+        width: 30px;
+      }
+
+      .negizgi_kontent {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .qatar {
+        display: flex;
+        width: 100%;
+      }
+
+      .tekst_div {
+        width: 50%;
+        padding: 100px 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: left;
+      }
+
+      .tekst_div h2 {
+        font-size: 36px;
+      }
+
+      .foto_div {
+        width: 50%;
+        padding: 0;
+      }
+
+      .foto_div img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+      }
+
+      .tekst_div p {
+        line-height: 1.5;
+        color: #808080;
+      }
+
+      .k_bilu {
+        color: black;
+        font-weight: bold;
+        position: relative;
+        display: inline-block;
+        width: fit-content;
+        cursor: pointer;
+        margin-top: 30px;
+      }
+      .k_bilu::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 8px;
+        border-radius: 5px;
+        opacity: 0.5;
+        z-index: -1;
+      }
+      .sari_ast::after {
+        background-color: #fce38a;
+      }
+      .qizil_ast::after {
+        background-color: #f7556a;
+      }
+
+      .fon_div {
+        width: 50%;
+        height: 600px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 50px;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .fon_div h3 {
+        font-size: 28px;
+      }
+
+      .grafika {
+        background-image: url("images/desktop/image-graphic-design.jpg");
+        color: #235848;
+      }
+
+      .foto {
+        background-image: url("images/desktop/image-photography.jpg");
+        color: #164663;
+      }
+
+      .fon_div p {
+        width: 60%;
+        line-height: 1.5;
+      }
+
+      .test_blok {
+        padding: 100px 0;
+        text-align: center;
+        background-color: #fffaf8;
+        width: 100%;
+      }
+
+      .test_blok h2 {
+        color: #a7a7a7;
+        font-size: 20px;
+        letter-spacing: 5px;
+        margin-bottom: 50px;
+      }
+
+      .kartalar {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 20px;
+        padding: 0 20px;
+      }
+
+      .karta {
+        width: 30%;
+      }
+
+      .karta img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        margin-bottom: 30px;
+      }
+
+      .karta small {
+        color: #a7a7a7;
+      }
+
+      .foto_jiyn {
+        display: flex;
+        width: 100%;
+      }
+
+      .gal_bir_foto {
+        width: 25%;
+      }
+
+      .gal_bir_foto img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .ayak {
+        background-color: #90d4c6;
+        color: #235848;
+        text-align: center;
+        padding: 60px 0;
+        width: 100%;
+      }
+
+      .ayak h3 {
+        font-size: 30px;
+        margin-bottom: 30px;
+      }
+
+      .ayak_silteme {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-bottom: 60px;
+      }
+
+      .social {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="bas_blok">
+      <div class="bas_nav">
+        <div style="font-size: 24px; font-weight: bold">sunnyside</div>
+        <div class="silteme">
+          <span>About</span>
+          <span>Services</span>
+          <span>Projects</span>
+          <span class="knopka">CONTACT</span>
+        </div>
+      </div>
+
+      <h1>WE ARE CREATIVES</h1>
+      <img src="images/icon-arrow-down.svg" alt="Arrow Down" />
+    </div>
+
+    ---
+
+    <div class="negizgi_kontent">
+      <div class="qatar">
+        <div class="tekst_div">
+          <h2>Transform your brand</h2>
+          <p>
+            We are a full-service creative agency specializing in helping brands
+            grow fast. Engage your clients through compelling visuals that do
+            most of the marketing for you.
+          </p>
+          <span class="k_bilu sari_ast">LEARN MORE</span>
+        </div>
+        <div class="foto_div">
+          <img
+            src="images/desktop/image-transform.jpg"
+            alt="Egg on Yellow Background"
+          />
+        </div>
+      </div>
+
+      <div class="qatar">
+        <div class="foto_div">
+          <img
+            src="images/desktop/image-stand-out.jpg"
+            alt="Pink Glass on Coral Background"
+          />
+        </div>
+        <div class="tekst_div">
+          <h2>Stand out to the right audience</h2>
+          <p>
+            Using a collaborative formula of designers, researchers,
+            photographers, videographers, and copywriters, we’ll build and
+            extend your brand in digital places.
+          </p>
+          <span class="k_bilu qizil_ast">LEARN MORE</span>
+        </div>
+      </div>
+
+      <div class="qatar">
+        <div class="fon_div grafika">
+          <h3>Graphic Design</h3>
+          <p>
+            Great design makes you memorable. We deliver artwork that
+            underscores your brand message and captures potential clients’
+            attention.
+          </p>
+        </div>
+        <div class="fon_div foto">
+          <h3>Photography</h3>
+          <p>
+            Increase your credibility by getting the most stunning, high-quality
+            photos that improve your business image.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    ---
+
+    <div class="test_blok">
+      <h2>CLIENT TESTIMONIALS</h2>
+
+      <div class="kartalar">
+        <div class="karta">
+          <img src="images/image-emily.jpg" alt="Emily R." />
+          <p>
+            Sunnyside’s enthusiasm coupled with their keen interest in our
+            brand’s success made it a satisfying and enjoyable experience.
+          </p>
+          <h4>Emily R.</h4>
+          <small>Marketing Director</small>
+        </div>
+
+        <div class="karta">
+          <img src="images/image-thomas.jpg" alt="Thomas S." />
+          <p>
+            Sunnyside exceeded our expectations and delivered a stunning new
+            website we all love.
+          </p>
+          <h4>Thomas S.</h4>
+          <small>Chief Operating Officer</small>
+        </div>
+
+        <div class="karta">
+          <img src="images/image-jennie.jpg" alt="Jennie F." />
+          <p>
+            Incredible end result! Our sales increased over 400% when we worked
+            with Sunnyside.
+          </p>
+          <h4>Jennie F.</h4>
+          <small>Business Owner</small>
+        </div>
+      </div>
+    </div>
+
+    ---
+
+    <div class="foto_jiyn">
+      <div class="gal_bir_foto">
+        <img
+          src="images/desktop/image-gallery-milkbottles.jpg"
+          alt="Milk Bottles"
+        />
+      </div>
+      <div class="gal_bir_foto">
+        <img src="images/desktop/image-gallery-orange.jpg" alt="Orange Slice" />
+      </div>
+      <div class="gal_bir_foto">
+        <img src="images/desktop/image-gallery-cone.jpg" alt="Ice Cream Cone" />
+      </div>
+      <div class="gal_bir_foto">
+        <img
+          src="images/desktop/image-gallery-sugarcubes.jpg"
+          alt="Sugar Cubes"
+        />
+      </div>
+    </div>
+
+    ---
+
+    <div class="ayak">
+      <h3>sunnyside</h3>
+      <div class="ayak_silteme">
+        <span>About</span>
+        <span>Services</span>
+        <span>Projects</span>
+      </div>
+      <div class="social">
+        <img src="images/icon-facebook.svg" alt="Facebook" />
+        <img src="images/icon-instagram.svg" alt="Instagram" />
+        <img src="images/icon-twitter.svg" alt="Twitter" />
+        <img src="images/icon-pinterest.svg" alt="Pinterest" />
+      </div>
+    </div>
+  </body>
+</html>
